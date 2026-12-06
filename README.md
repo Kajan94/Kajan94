@@ -21,5 +21,5 @@ J’ai conçu un assistant RAG local avec n8n, Qdrant et Ollama. J’ai aussi d�
 
 ## Disponibilités
 
-- Alternance d’un an, avec un démarrage possible jusqu’à fin décembre 2026.
+- Recherche une Alternance, dès que possible.
 - Stage du 8 mars au 13 juin 2027.
