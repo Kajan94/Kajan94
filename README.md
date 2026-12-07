@@ -2,7 +2,7 @@
 
 Étudiant en 3e année de BUT Informatique à l’IUT de Créteil-Vitry (UPEC). Je travaille avec Python, SQL et JavaScript sur le traitement de données, le développement web et l’automatisation.
 
-**[Portfolio](https://kajan94.github.io/Portefolio/)** · [LinkedIn](https://www.linkedin.com/in/kajan-arulnathan-b466a1330/)
+**[Portefolio](https://portfolio-kajan.pages.dev/)** · [LinkedIn](https://www.linkedin.com/in/kajan-arulnathan-b466a1330/)
 
 ## Projets à découvrir
 
